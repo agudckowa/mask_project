@@ -1,0 +1,128 @@
+[
+  {
+    "time": "2026-07-03 08:19:28",
+    "filename": "1.jpg",
+    "prediction": "with_mask",
+    "confidence": 1.0
+  },
+  {
+    "time": "2026-07-03 08:30:02",
+    "filename": "complex6.jpg",
+    "prediction": "without_mask",
+    "confidence": 1.0
+  },
+  {
+    "time": "2026-07-03 08:30:49",
+    "filename": "complex11.jpg",
+    "prediction": "mask_weared_incorrect",
+    "confidence": 0.8256
+  },
+  {
+    "time": "2026-07-03 08:31:38",
+    "filename": "5.jpg",
+    "prediction": "with_mask",
+    "confidence": 1.0
+  },
+  {
+    "time": "2026-07-03 08:32:02",
+    "filename": "complex8.jpg",
+    "prediction": "without_mask",
+    "confidence": 1.0
+  },
+  {
+    "time": "2026-07-03 08:32:55",
+    "filename": "complex12.jpg",
+    "prediction": "mask_weared_incorrect",
+    "confidence": 0.8523
+  },
+  {
+    "time": "2026-07-03 08:55:52",
+    "filename": "1.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.7147
+  },
+  {
+    "time": "2026-07-03 08:56:03",
+    "filename": "2.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.9824
+  },
+  {
+    "time": "2026-07-03 08:56:13",
+    "filename": "complex6.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.9964
+  },
+  {
+    "time": "2026-07-03 08:56:25",
+    "filename": "complex8.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.9987
+  },
+  {
+    "time": "2026-07-03 08:56:36",
+    "filename": "complex11.jpg",
+    "prediction": "mask_weared_incorrect",
+    "confidence": 0.5819
+  },
+  {
+    "time": "2026-07-03 08:56:45",
+    "filename": "complex9.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.9967
+  },
+  {
+    "time": "2026-07-03 08:57:03",
+    "filename": "complex13.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.5021
+  },
+  {
+    "time": "2026-07-03 08:57:16",
+    "filename": "4.jpg",
+    "prediction": "with_mask",
+    "confidence": 0.3991
+  },
+  {
+    "time": "2026-07-03 08:57:26",
+    "filename": "2.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.9824
+  },
+  {
+    "time": "2026-07-03 09:09:19",
+    "filename": "3.jpg",
+    "prediction": "mask_weared_incorrect",
+    "confidence": 1.0
+  },
+  {
+    "time": "2026-07-03 09:13:09",
+    "filename": "complex8.jpg",
+    "prediction": "with_mask",
+    "confidence": 1.0
+  },
+  {
+    "time": "2026-07-03 09:16:13",
+    "filename": "complex14.jpg",
+    "prediction": "with_mask",
+    "confidence": 0.9772
+  },
+  {
+    "time": "2026-07-03 09:16:32",
+    "filename": "complex11.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.8256
+  },
+  {
+    "time": "2026-07-03 09:22:38",
+    "filename": "complex11.jpg",
+    "prediction": "without_mask",
+    "confidence": 0.8256
+  },
+  {
+    "time": "2026-07-03 09:24:13",
+    "filename": "complex14.jpg",
+    "prediction": "with_mask",
+    "confidence": 0.9772
+  }
+]
